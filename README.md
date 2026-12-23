@@ -103,7 +103,7 @@ Non-linear OS pointer acceleration distorts spatial-to-motor mapping and degrade
 
 * **Intel macOS:** In **Terminal**, run `defaults write .GlobalPreferences com.apple.scaling -1`, then log out or restart (re-apply and log out/restart if tracking speed is changed later).
 
-### Posture, Grip & Natural Hand Shape Rule
+### Posture and Grip
 
 * Rest the forearm on the desk or table edge under its full natural weight—neither holding it up nor pressing it down—allowing it to lift naturally when shifting position.
 
