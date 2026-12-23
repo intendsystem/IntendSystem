@@ -162,7 +162,7 @@ All execution modes rely on **if-condition based triggers** (such as saying `"Go
 
 * **Rule Control via Intends Under Subconscious Takeover:** Gameplay rules must be governed and modified using intends rather than manual hand steering because once the subconscious takes over the game loop, you cannot steer or dictate those rules manually with your hand.
 
-* **Blue-Squares & Flow State:** Enable `auto-exist` at the bottom border of the compact arena, trigger `intend-go` with a cluster gameplay rule, and withdraw conscious micromanagement. If conscious interference creeps in, relax the hand and execute a sudden cutoff of conscious cooperation—the loop continues without conscious intervention.
+* **Blue-Squares Game & Flow State:** Enable `auto-exist` at the bottom border of the compact arena, trigger `intend-go` with a cluster gameplay rule, and withdraw conscious micromanagement. If conscious interference creeps in, relax the hand and execute a sudden cutoff of conscious cooperation—the loop continues without conscious intervention.
 
 * **Pacing / Hesitation Fix:** If the pointer pauses briefly on targets before clicking, intend to slow movement speed for a few seconds, then intend to speed up again.
 
