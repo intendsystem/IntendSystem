@@ -168,6 +168,8 @@ All execution modes rely on **if-condition based triggers** (such as saying `"Go
 
 * **Session Re-Entry:** On subsequent sessions or when returning to your desk, verify `auto-exist` or re-enable it via the stretching method (or by letting your hand physically feel like it is trying to continuously exist at its current spot) whenever needed; over repeated sessions, `auto-exist` transitions more readily into default execution with lower conscious interference.
 
+Note: The models and mechanisms described here—including "auto-exist," "if-condition" triggers, efference-copy framing, and the ~5% friction estimate—are practitioner hypotheses derived from interactive experiments, not validated neuroscience claims. Independent testing and formal measurement are left to researchers.
+
 ### FAQ & More Info
 Read the FAQ on the website:
 [Intend System](https://www.intendsystem.com)
