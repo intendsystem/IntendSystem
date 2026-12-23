@@ -72,7 +72,7 @@ Every principle below was derived through direct experimentation across pointer 
 
  1. **Random Target Selection:** Using multiple squares and the intend to hit random squares in the gameplay rules of the blue-squares game makes the subconscious do the action (go and continuously exist at the randomly selected square), which keeps the conscious mind uninvolved because the target was selected by the subconscious, the movement starts first, and the conscious mind comes to know later—and it works because humans know the meaning of "random."
 
- 2. **Exist (Closed-Loop Control System):** The exist state (closed-loop control system) is activated when you intend to exist at a new target rather than generally moving in the direction of the target (open-loop control system). An `Exist` intent solves **"The Gaze-Shift Problem."**
+ 2. **Exist (Closed-Loop Control System):** A closed-loop control state—which we called `exist`—is activated when you intend to exist at a new target rather than generally moving in the direction of the target (open-loop control system). An `exist` intent solves **"The Gaze-Shift Problem."**
 
  3. **If-Condition Triggers:** An if-condition based intend avoids conscious mind interference due to the inability of the conscious mind to quickly engage when the if-condition is met and the intended action starts.
 
@@ -80,7 +80,7 @@ Every principle below was derived through direct experimentation across pointer 
 
  5. **Z-Axis Force Cancellation:** Z-axis constant reaction forces cancellation—when Z-axis forces are kept constant, the 3-dimensional hand system can work accurately on the 2-dimensional mouse pad.
 
- 6. **Auto-Exist:** Letting your hand or any limb physically feel like it's trying to continuously exist wherever the pointer/hand/limb currently is enables a mode in which the system stays in a ready-to-move state to any new intended point without conscious consent or involvement—called `auto-exist` (continuous closed-loop system). Once active, it also supports intend chaining for multi-step complex tasks.
+ 6. **Auto-Exist:** Letting your hand or any limb physically feel like it's trying to continuously exist wherever the pointer/hand/limb currently is enables a mode in which the system stays in a ready-to-move state to any new intended point without conscious consent or involvement—which we called `auto-exist` (continuous closed-loop system). Once active, it also supports intend chaining for multi-step complex tasks.
 
  7. **The Stretching Method:** Using the stretching method to enable `auto-exist` (continuous closed-loop system).
 
