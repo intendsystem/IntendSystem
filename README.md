@@ -10,11 +10,11 @@ The **Intend System** is a motor-control and intent-driven task execution framew
 
 * **Exist (Discrete Closed-Loop State):** Specifying a target state (*"go and exist at target N"*) establishes an error-driven feedback loop (`e(t) = x_target - x_current(t)`, the gap between where you are and where you want to be) that drives the effector until the target condition is satisfied.
 
-* **Auto-Exist (Continuous Closed-Loop Mode):** Once enabled using any of the methods, auto-exist mode maintains an active, responsive motor-readiness state across arbitrary subsequent target updates (`x_target(k)`). A key advantage of maintaining this continuous closed-loop state is that **the brain continuously knows both the current position of the pointer (through ongoing visual tracking in the field of vision) and the current state/position of the effector**. Because initial position and readiness are already resolved in real time rather than reconstructed from scratch on every move—and because the continuous closed-loop controller remains active rather than terminating after a single point—it can immediately initiate a task and chain multiple sequential movements or sub-tasks without re-initializing conscious intervention at every step.
+* **Auto-Exist (Continuous Closed-Loop Mode):** Once enabled using any of the methods, `auto-exist` mode maintains an active, responsive motor-readiness state across arbitrary subsequent target updates (`x_target(k)`). A key advantage of maintaining this continuous closed-loop state is that **the brain continuously knows both the current position of the pointer (through ongoing visual tracking in the field of vision) and the current state/position of the effector**. Because initial position and readiness are already resolved in real time rather than reconstructed from scratch on every move—and because the continuous closed-loop controller remains active rather than terminating after a single point—it can immediately initiate a task and chain multiple sequential movements or sub-tasks without re-initializing conscious intervention at every step.
 
-Say you are clicking on two targets with a mouse pointer: you do not manage the hand movement like "move pointer along this curve and click at this coordinate," and you do not do it because your subconscious handles the trajectories and click timing. So why do you still miss a target sometimes? It is because of conscious interference. It's the conscious mind that makes changes to the path and timing when you are moving toward the target, resulting in a missed click. The auto-exist intend-go method fixes this by priming the hand and making the start of the movement subconscious, because saying "Go" satisfies the "if" condition of the formed intend to launch the first action—moving to the point. Once that condition is met, the remaining actions in the intend carry out automatically without conscious interference. Because you are trying to do nothing during the sequence, the entire chain—moving to the first target, clicking it, then moving to and clicking the second target—becomes automated without conscious interference, significantly improving both click accuracy and speed.
+Say you are clicking on two targets with a mouse pointer: you do not manage the hand movement like "move pointer along this curve and click at this coordinate," and you do not do it because your subconscious handles the trajectories and click timing. So why do you still miss a target sometimes? It is because of conscious interference. It's the conscious mind that makes changes to the path and timing when you are moving toward the target, resulting in a missed click. The `auto-exist` `intend-go` method fixes this by priming the hand and making the start of the movement subconscious, because saying "Go" satisfies the "if" condition of the formed intend to launch the first action—moving to the point. Once that condition is met, the remaining actions in the intend carry out automatically without conscious interference. Because you are trying to do nothing during the sequence, the entire chain—moving to the first target, clicking it, then moving to and clicking the second target—becomes automated without conscious interference, significantly improving both click accuracy and speed.
 
-A second advantage of Auto-Exist is its support for complex intends: by chaining intends, the brain always tracks the handoff point from one intend to the next—because Auto-Exist keeps the hand in a continuous closed-loop control state across every step—allowing it to pick up seamlessly and execute the click on the second target just as cleanly and accurately as the first, with the feeling of zero pickup time after the previous intend.
+A second advantage of `auto-exist` is its support for complex intends: by chaining intends, the brain always tracks the handoff point from one intend to the next—because `auto-exist` keeps the hand in a continuous closed-loop control state across every step—allowing it to pick up seamlessly and execute the click on the second target just as cleanly and accurately as the first, with the feeling of zero pickup time after the previous intend.
 
 ```
 [Discrete / Open-Loop Directional]
@@ -37,7 +37,7 @@ Target State (x_target) ──(+)──► [ Subconscious Motor Controller ] ─
 
 ### Why Users Default To Open-Loop: The Gaze-Shift Problem
 
-Users often default to open-loop movement rather than waiting to lock in an `Exist` target intent first because shifting gaze from a current position to a distant target takes time (roughly 200–300 ms), and holding the pointer still until visual target lock feels like wasted time—causing the hand to launch early while the exact target is still unresolved or being picked up mid-motion. Beyond the gaze-shift delay, another reason people default to open-loop is simply because they are unaware that a closed-loop method (the `Exist` intend) exists in the first place—assuming that firing in the general direction and then making final corrections at the end is the right approach. `Exist` and `Auto-Exist` solve the gaze-shift problem by combining predictive motor tracking with real-time closed-loop correction: even during an early launch toward a coarse spatial estimate (such as "an icon in the bottom-left corner"), they leverage the brain's internal spatial map and efference copy (its real-time prediction of the outgoing motor command and expected effector trajectory) to keep the movement in the right neighborhood and reduce initial error before full visual lock occurs. At the same time, they keep closed-loop readiness active so early launches are more forgiving than a cold start, and once the eyes acquire the exact target and the `Exist` intent locks in mid-movement, they pick up the real-time pointer and effector state on the fly to absorb the remaining residual error smoothly (because they use a closed-loop control system) without resetting or manually patching at the end.
+Users often default to open-loop movement rather than waiting to lock in an `Exist` target intent first because shifting gaze from a current position to a distant target takes time (roughly 200–300 ms), and holding the pointer still until visual target lock feels like wasted time—causing the hand to launch early while the exact target is still unresolved or being picked up mid-motion. Beyond the gaze-shift delay, another reason people default to open-loop is simply because they are unaware that a closed-loop method (the `Exist` intend) exists in the first place—assuming that firing in the general direction and then making final corrections at the end is the right approach. `exist` and `auto-exist` solve the gaze-shift problem by combining predictive motor tracking with real-time closed-loop correction: even during an early launch toward a coarse spatial estimate (such as "an icon in the bottom-left corner"), they leverage the brain's internal spatial map and efference copy (its real-time prediction of the outgoing motor command and expected effector trajectory) to keep the movement in the right neighborhood and reduce initial error before full visual lock occurs. At the same time, they keep closed-loop readiness active so early launches are more forgiving than a cold start, and once the eyes acquire the exact target and the `Exist` intent locks in mid-movement, they pick up the real-time pointer and effector state on the fly to absorb the remaining residual error smoothly (because they use a closed-loop control system) without resetting or manually patching at the end.
 
 ### Force Balance & 3D-to-2D Pointer Mechanics
 
@@ -62,7 +62,7 @@ Conflicting intends happen when an active `auto-exist` motor loop fires a carryo
 
 ### Why Auto-Exist Isn't the Default Mode: The Safety Clutch
  
-Your default state isn't the weak version—it's the safety clutch. Auto-exist is the performance gear: the brain leaves it off by default to prevent accidental actions and save energy, and the Intend System simply gives you the switch to engage it deliberately when you actually need speed and precision.
+Your default state isn't the weak version—it's the safety clutch. `auto-exist` is the performance gear: the brain leaves it off by default to prevent accidental actions and save energy, and the Intend System simply gives you the switch to engage it deliberately when you actually need speed and precision.
 
 ## 2. Breakthroughs
 
@@ -78,15 +78,15 @@ Every principle below was derived through direct experimentation across pointer 
 
  5. **Z-Axis Force Cancellation:** Z-axis constant reaction forces cancellation—when Z-axis forces are kept constant, the 3-dimensional hand system can work accurately on the 2-dimensional mouse pad.
 
- 6. **Auto-Exist:** Letting your hand or any limb physically feel like it's trying to continuously exist wherever the pointer/hand/limb currently is enables a mode in which the system stays in a ready-to-move state to any new intended point without conscious consent or involvement—called auto-exist (continuous closed-loop system). Once active, it also supports intend chaining for multi-step complex tasks.
+ 6. **Auto-Exist:** Letting your hand or any limb physically feel like it's trying to continuously exist wherever the pointer/hand/limb currently is enables a mode in which the system stays in a ready-to-move state to any new intended point without conscious consent or involvement—called `auto-exist` (continuous closed-loop system). Once active, it also supports intend chaining for multi-step complex tasks.
 
- 7. **The Stretching Method:** Using the stretching method to enable auto-exist (continuous closed-loop system).
+ 7. **The Stretching Method:** Using the stretching method to enable `auto-exist` (continuous closed-loop system).
 
- 8. **15-Minute Flow-State Automaticity:** Flow-state automaticity activates in 15 minutes when the blue-squares game is played with a top level intend of gameplay rules with auto-exist (continuous closed-loop system) turned on.
+ 8. **15-Minute Flow-State Automaticity:** Flow-state automaticity activates in 15 minutes when the blue-squares game is played with a top level intend of gameplay rules with `auto-exist` (continuous closed-loop system) turned on.
 
- 9. **General Physical Application:** In physical activities, remove conscious interference by using auto-exist (continuous closed-loop system) for 1 or more limbs and then use intend-go or simply intend to perform the required task without consciously moving the limb.
+ 9. **General Physical Application:** In physical activities, remove conscious interference by using `auto-exist` (continuous closed-loop system) for 1 or more limbs and then use `intend-go` or simply intend to perform the required task without consciously moving the limb.
 
-10. **Conflicting Intends:** Conflicting intends are the reason for the hand (which is in auto-exist, the continuous closed-loop control system) moving automatically without conscious mind consent.
+10. **Conflicting Intends:** Conflicting intends are the reason for the hand (which is in `auto-exist`, the continuous closed-loop control system) moving automatically without conscious mind consent.
 
 ## 3. Environment Setup & Biomechanical Baseline
 
@@ -118,19 +118,19 @@ An **intend** defines a target state, task sequence, or conditional/loop rule (`
 
 ### Defining Auto-Exist
 
-**Auto-exist** is the `exist` intend running continuously without stopping. When at rest, it continuously tries to exist wherever the pointer or limb currently is; when placed on a moving target, it tracks and moves along with that target; and the moment you switch to a new target, it moves toward the new target and continuously exists on it.
+`Auto-exist` is the `exist` intend running continuously without stopping. When at rest, it continuously tries to exist wherever the pointer or limb currently is; when placed on a moving target, it tracks and moves along with that target; and the moment you switch to a new target, it moves toward the new target and continuously exists on it.
 
 ### The Stretching Method To Switch On Auto-Exist
 
 1. Establish a boundary constraint (e.g., grey circle, taskbar edge, game area bottom border, or smartphone bottom bezel) with a rule such as *"pointer should not be allowed to cross the line/circle."*—the subconscious enforces the stop while your conscious mind pushes further to create the stretch.
 
-2. From the stretched offset position, perform intend-go to *"go and continuously exist inside target number 1 when I say Go"*, and release from the stretched position right after saying **"Go"** which enables `auto-exist` by the time it reaches target `1`.
+2. From the stretched offset position, perform `intend-go` to *"go and continuously exist inside target number 1 when I say Go"*, and release from the stretched position right after saying **"Go"** which enables `auto-exist` by the time it reaches target `1`.
 
-3. To recognize the feel of the subconscious intiated movement, execute the stretching action again and perform intend-go for targets `1` through `9` in one continuous sequence.
+3. To recognize the feel of the subconscious intiated movement, execute the stretching action again and perform `intend-go` for targets `1` through `9` in one continuous sequence.
 
 ### An Alternate Method To Switch On Auto-Exist
 
-Letting your limb physically feel like it is trying to continuously exist right at its current spot will activate auto-exist—allowing you to execute complex intend-go actions smoothly in the continuous closed-loop control mode.
+Letting your limb physically feel like it is trying to continuously exist right at its current spot will activate `auto-exist`—allowing you to execute complex `intend-go` actions smoothly in the continuous closed-loop control mode.
 
 ### Execution Modes
 
@@ -138,13 +138,13 @@ All execution modes rely on **if-condition based triggers** (such as saying `"Go
 
 * **Intend-Go:** Define the target or multi-step intend and trigger **"Go"** (or mental release) for autonomous closed-loop execution across the entire path—automating the full trajectory from start to destination rather than just the initial direction or a portion of the movement. In this method, the user starts by practicing `intend-go` while explicitly saying or thinking **"Go"** to release the intend into execution, pays close attention to what happens right at that trigger point, and learns the underlying **mental gesture** of releasing/initiating the movement. With practice, the user automates and triggers that mental gesture without saying **"Go"**—leaving a clean `intend-go` where simply applying the intend alone drives the action.
 
-* **Control-Key-Release:** With auto-exist active, hold the `Control` key on keyboard while picturing a multi-step sequence (e.g., moving to a point, creating folders, deleting text files, emptying trash), then release the `Control` key so the chained sequence runs automatically.
+* **Control-Key-Release:** With `auto-exist` active, hold the `Control` key on keyboard while picturing a multi-step sequence (e.g., moving to a point, creating folders, deleting text files, emptying trash), then release the `Control` key so the chained sequence runs automatically.
 
 * **Subconscious Click Automation (Single, Conditional & Iterative Clicks):** Clicking does not require conscious finger-by-finger timing; once an intend specifies a click rule—whether a single target click, a conditional trigger (`IF <target/hitbox boundary crossed> THEN <click>` or `IF <target/hitbox reached> THEN <click>`), or an iterative loop (`LOOP <click> UNTIL <target cleared>`)—the subconscious motor controller fires clicks automatically at reflex speed upon target acquisition without conscious intervention.
 
 * **Follow-Eyes:** Lock gaze onto a target and intend for the pointer to track gaze location.
 
-* **Auto-Exist Manual Mode & Hybrid Test:** With auto-exist active, manual movement itself achieves significantly higher precision than standard conscious manual control because the effector is already operating in a continuous closed-loop state without conscious over-steering or trajectory micromanagement. Blend this heightened manual cursor control with mid-stroke `intend-go` triggers—such as *"click on all the characters of that word when I say Go"* or, in fast-paced games, pairing manual path/corner steering with rapid target intends (*"click on the head hitboxes of those two players one by one until each player is down"*).
+* **Auto-Exist Manual Mode & Hybrid Test:** With `auto-exist` active, manual movement itself achieves significantly higher precision than standard conscious manual control because the effector is already operating in a continuous closed-loop state without conscious over-steering or trajectory micromanagement. Blend this heightened manual cursor control with mid-stroke `intend-go` triggers—such as *"click on all the characters of that word when I say Go"* or, in fast-paced games, pairing manual path/corner steering with rapid target intends (*"click on the head hitboxes of those two players one by one until each player is down"*).
 
 ## 5. Flow-State Activation
 
@@ -160,11 +160,11 @@ All execution modes rely on **if-condition based triggers** (such as saying `"Go
 
 * **Rule Control via Intends Under Subconscious Takeover:** Gameplay rules must be governed and modified using intends rather than manual hand steering because once the subconscious takes over the game loop, you cannot steer or dictate those rules manually with your hand.
 
-* **Blue-Squares & Flow State:** Enable auto-exist at the bottom border of the compact arena, trigger `intend-go` with a cluster gameplay rule, and withdraw conscious micromanagement. If conscious interference creeps in, relax the hand and execute a sudden cutoff of conscious cooperation—the loop continues without conscious intervention.
+* **Blue-Squares & Flow State:** Enable `auto-exist` at the bottom border of the compact arena, trigger `intend-go` with a cluster gameplay rule, and withdraw conscious micromanagement. If conscious interference creeps in, relax the hand and execute a sudden cutoff of conscious cooperation—the loop continues without conscious intervention.
 
 * **Pacing / Hesitation Fix:** If the pointer pauses briefly on targets before clicking, intend to slow movement speed for a few seconds, then intend to speed up again.
 
-* **Desktop, DAW, Smartphone & Physical Limb Tasks:** Use `intend-go` and multi-step task chaining across desktop navigation, browser/file workflows, and DAW timeline/region selection. In the real world, one or more limbs can be placed into `auto-exist` mode (the stretching method—such as stretching at any imaginary line and performing intend-go or by letting your limb physically feel like it is trying to continuously exist right at its current spot)—so `intend-go` executes physical actions like picking up a mug, drawing, or taking a shot/kick without conscious movement. Rehearse unfamiliar complex tasks consciously once if needed, then execute via `intend-go`.
+* **Desktop, DAW, Smartphone & Physical Limb Tasks:** Use `intend-go` and multi-step task chaining across desktop navigation, browser/file workflows, and DAW timeline/region selection. In the real world, one or more limbs can be placed into `auto-exist` mode (the stretching method—such as stretching at any imaginary line and performing `intend-go` or by letting your limb physically feel like it is trying to continuously exist right at its current spot)—so `intend-go` executes physical actions like picking up a mug, drawing, or taking a shot/kick without conscious movement. Rehearse unfamiliar complex tasks consciously once if needed, then execute via `intend-go`.
 
 * **Session Re-Entry:** On subsequent sessions or when returning to your desk, verify `auto-exist` or re-enable it via the stretching method (or by letting your hand physically feel like it is trying to continuously exist at its current spot) whenever needed; over repeated sessions, `auto-exist` transitions more readily into default execution with lower conscious interference.
 
