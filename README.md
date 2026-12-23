@@ -2,6 +2,8 @@
 
 The **Intend System** is a motor-control and intent-driven task execution framework built on a practical insight: most of the underlying closed-loop motor, visual-tracking, and automaticity capabilities already exist biologically—the main bottleneck is conscious trajectory micromanagement, abrupt stop-and-start arrest, and cognitive-motor friction. Across pointer navigation, subconscious click automation, aim training, desktop/DAW automation, and physical limb tasks, the framework provides a systematic method to enable and route those capabilities. Instead of issuing continuous conscious steering commands (`Δx, Δy` or joint-by-joint corrections) or manually timing every click, the user specifies target states, boundary constraints, or conditional/iterative rules as **intends**, allowing subconscious closed-loop control loops to execute both the movement and the click patterns.
 
+Note: The models, mechanisms, and estimates described in this document are practitioner hypotheses derived from interactive experiments, not validated neuroscience claims. Independent testing and formal measurement are left to researchers.
+
 ## 1. Control Architecture & Diagrams
 
 ### Open-Loop vs. Target-State Closed-Loop vs. Continuous Closed-Loop (`Auto-Exist`)
@@ -167,8 +169,6 @@ All execution modes rely on **if-condition based triggers** (such as saying `"Go
 * **Desktop, DAW, Smartphone & Physical Limb Tasks:** Use `intend-go` and multi-step task chaining across desktop navigation, browser/file workflows, and DAW timeline/region selection. In the real world, one or more limbs can be placed into `auto-exist` mode (the stretching method—such as stretching at any imaginary line and performing `intend-go` or by letting your limb physically feel like it is trying to continuously exist right at its current spot)—so `intend-go` executes physical actions like picking up a mug, drawing, or taking a shot/kick without conscious movement. Rehearse unfamiliar complex tasks consciously once if needed, then execute via `intend-go`.
 
 * **Session Re-Entry:** On subsequent sessions or when returning to your desk, verify `auto-exist` or re-enable it via the stretching method (or by letting your hand physically feel like it is trying to continuously exist at its current spot) whenever needed; over repeated sessions, `auto-exist` transitions more readily into default execution with lower conscious interference.
-
-Note: The models and mechanisms described here—including "auto-exist," "if-condition" triggers, efference-copy framing, and the ~5% friction estimate—are practitioner hypotheses derived from interactive experiments, not validated neuroscience claims. Independent testing and formal measurement are left to researchers.
 
 ### FAQ & More Info
 Read the FAQ on the website:
