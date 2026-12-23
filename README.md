@@ -12,7 +12,7 @@ The **Intend System** is a motor-control and intent-driven task execution framew
 
 * **Auto-Exist (Continuous Closed-Loop Mode):** Once enabled using any of the methods, auto-exist mode maintains an active, responsive motor-readiness state across arbitrary subsequent target updates (`x_target(k)`). A key advantage of maintaining this continuous closed-loop state is that **the brain continuously knows both the current position of the pointer (through ongoing visual tracking in the field of vision) and the current state/position of the effector**. Because initial position and readiness are already resolved in real time rather than reconstructed from scratch on every move—and because the continuous closed-loop controller remains active rather than terminating after a single point—it can immediately initiate a task and chain multiple sequential movements or sub-tasks without re-initializing conscious intervention at every step.
 
-Say you are clicking on two targets with a mouse pointer: you do not manage the hand movement like "move pointer along this curve and click at this coordinate," and you do not do it because your subconscious handles the trajectories and click timing. So why do you still miss a target sometimes? It is because of conscious interference. It's the conscious mind that makes changes to the path and timing when you are moving toward the target, resulting in a missed click. The `auto-exist` `intend-go` method fixes this by priming the hand and making the start of the movement subconscious, because saying "Go" satisfies the "if" condition of the formed intend to launch the first action—moving to the point. Once that condition is met, the remaining actions in the intend carry out automatically without conscious interference. Because you are trying to do nothing during the sequence, the entire chain—moving to the first target, clicking it, then moving to and clicking the second target—becomes automated without conscious interference, significantly improving both click accuracy and speed.
+Say you are clicking on two targets with a mouse pointer: you do not manage the hand movement like "move pointer along this curve and click at this coordinate," and you do not do it because your subconscious handles the trajectories and click timing. So why do you still miss a target sometimes? It is because of conscious interference. It's the conscious mind that makes changes to the path and timing when you are moving toward the target, resulting in a missed click. The auto-exist intend-go method fixes this by priming the hand and making the start of the movement subconscious, because saying "Go" satisfies the "if" condition of the formed intend to launch the first action—moving to the point. Once that condition is met, the remaining actions in the intend carry out automatically without conscious interference. Because you are trying to do nothing during the sequence, the entire chain—moving to the first target, clicking it, then moving to and clicking the second target—becomes automated without conscious interference, significantly improving both click accuracy and speed.
 
 A second advantage of Auto-Exist is its support for complex intends: by chaining intends, the brain always tracks the handoff point from one intend to the next—because Auto-Exist keeps the hand in a continuous closed-loop control state across every step—allowing it to pick up seamlessly and execute the click on the second target just as cleanly and accurately as the first, with the feeling of zero pickup time after the previous intend.
 
@@ -102,7 +102,7 @@ Non-linear OS pointer acceleration distorts spatial-to-motor mapping and degrade
 
 * **Intel macOS:** In **Terminal**, run `defaults write .GlobalPreferences com.apple.scaling -1`, then log out or restart (re-apply and log out/restart if tracking speed is changed later).
 
-### Posture and Grip
+### Posture, Grip & Natural Hand Shape Rule
 
 * Rest the forearm on the desk or table edge under its full natural weight—neither holding it up nor pressing it down—allowing it to lift naturally when shifting position.
 
@@ -122,11 +122,11 @@ An **intend** defines a target state, task sequence, or conditional/loop rule (`
 
 ### The Stretching Method To Switch On Auto-Exist
 
-1. Establish a boundary constraint (e.g., grey circle, taskbar edge, game area bottom border, or smartphone bottom bezel) with a rule such as *"pointer should not be allowed to cross the line/circle."*
+1. Establish a boundary constraint (e.g., grey circle, taskbar edge, game area bottom border, or smartphone bottom bezel) with a rule such as *"pointer should not be allowed to cross the line/circle."*—the subconscious enforces the stop while your conscious mind pushes further to create the stretch.
 
-2. Push/stretch against the boundary from an offset position, state or think the target-existence intend (e.g., *"go and continuously exist inside target number 1 when I say Go"*), and release on **"Go"** (or the mental release gesture).
+2. From the stretched offset position, perform intend-go to *"go and continuously exist inside target number 1 when I say Go"*, and release from the stretched position right after saying **"Go"** which enables `auto-exist` by the time it reaches target `1`.
 
-3. Execute targets `1` through `9` in one continuous sequence without stopping mid-run to re-read instructions.
+3. To recognize the feel of the subconscious intiated movement, execute the stretching action again and perform intend-go for targets `1` through `9` in one continuous sequence.
 
 ### An Alternate Method To Switch On Auto-Exist
 
