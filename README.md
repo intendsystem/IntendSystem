@@ -126,7 +126,7 @@ An **intend** defines a target state, task sequence, or conditional/loop rule (`
 
 2. From the stretched offset position, perform `intend-go` to *"go and continuously exist inside target number 1 when I say Go"*, and release from the stretched position right after saying **"Go"** which enables `auto-exist` by the time it reaches target `1`.
 
-3. To recognize the feel of the subconscious intiated movement, execute the stretching action again and perform `intend-go` for targets `1` through `9` in one continuous sequence.
+3. To recognize the feel of the subconscious-initiated movement, execute the stretching action again and perform `intend-go` for targets `1` through `9` in one continuous sequence.
 
 ### An Alternate Method To Switch On Auto-Exist
 
