@@ -131,7 +131,7 @@ An **intend** defines a target state, task sequence, or conditional/loop rule (`
 
 ### An Alternate Method To Switch On Auto-Exist
 
-Letting your limb physically feel like it is trying to continuously exist right at its current spot will activate auto-exist—allowing you to execute complex intend-go actions smoothly in closed-loop control mode.
+Letting your limb physically feel like it is trying to continuously exist right at its current spot will activate auto-exist—allowing you to execute complex intend-go actions smoothly in the continuous closed-loop control mode.
 
 ### Execution Modes
 
