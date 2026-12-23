@@ -1,0 +1,2 @@
+- **Website:** [Intend System](https://www.intendsystem.com)
+- **Intend System App and Demo Steam Store:** [Intend System on Steam](https://store.steampowered.com/app/5024600/Intend_System/)
