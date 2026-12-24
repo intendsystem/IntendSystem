@@ -56,7 +56,7 @@ On a 2D pointing surface (mousepad/trackpad), the human arm/hand operates as a m
           -Z (Desk / Pad Surface)
 ```
 
-In plain terms: when the desk supports the weight of your arm steadily (cancelling out gravity along the vertical axis), the cursor moves much more smoothly and predictably. In our calculations, horizontal friction from the hand and mouse skates accounts for only about 5% of the force involved in moving the weight of the hand and arm—meaning it is effectively negligible, so grip style and other forces have no meaningful effect on movement as the brain adapts itself for those.
+In plain terms: when the desk supports the weight of your arm steadily (cancelling out gravity along the vertical axis), the cursor moves much more smoothly and predictably. In our calculations, horizontal friction from the hand and mouse skates accounts for only about 5 percent of the force involved in moving the weight of the hand and arm—meaning it is effectively negligible, keeping the signal-to-noise ratio high even as grip changes, and separately, the brain adapts to other forces or grip styles through instant closed-loop feedback.
 
 ### Conflicting Intends (Hand Moving On Its Own)
 
