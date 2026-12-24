@@ -68,7 +68,7 @@ Your default state isn't the weak version—it's the safety clutch. `auto-exist`
 
 ## 2. Breakthroughs
 
-Every principle below was derived through direct experimentation across pointer control, target games, desktop automation, and physical movement:
+While these principles may or may not have parallels in biological studies in some form, each was independently derived through direct experimentation and testing across pointer control, target games, desktop automation, and physical movement:
 
  1. **Random Target Selection:** Using multiple squares and the intend to hit random squares in the gameplay rules of the blue-squares game makes the subconscious do the action (go and continuously exist at the randomly selected square), which keeps the conscious mind uninvolved because the target was selected by the subconscious, the movement starts first, and the conscious mind comes to know later—and it works because humans know the meaning of "random."
 
