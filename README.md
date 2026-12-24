@@ -146,7 +146,7 @@ All execution modes rely on **if-condition based triggers** (such as saying `"Go
 
 * **Follow-Eyes:** Lock gaze onto a target and intend for the pointer to track gaze location.
 
-* **Auto-Exist Manual Mode & Hybrid Test:** With `auto-exist` active, manual movement itself achieves significantly higher precision than standard conscious manual control because the effector is already operating in a continuous closed-loop state without conscious over-steering or trajectory micromanagement. Blend this heightened manual cursor control with mid-stroke `intend-go` triggers—such as *"click on all the characters of that word when I say Go"* or, in fast-paced games, pairing manual path/corner steering with rapid target intends (*"click on the head hitboxes of those two players one by one until each player is down"*).
+* **Auto-Exist Manual Mode & Hybrid Test:** With `auto-exist` active, manual movement itself achieves significantly higher precision than standard conscious manual control because the effector is already operating in a continuous closed-loop state without conscious over-steering or trajectory micromanagement. Blend this heightened manual cursor control with mid-stroke `intend-go` triggers—such as *"click on all the characters of that word when I say Go"* or, in fast-paced games, pairing manual path/corner steering with a rapid target intend-go like *"click the head hitbox of the first player repeatedly until the player is down, then switch to the second player and repeat"*.
 
 ## 5. Flow-State Activation
 
