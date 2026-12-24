@@ -124,6 +124,8 @@ An **intend** defines a target state, task sequence, or conditional/loop rule (`
 
 ### The Stretching Method To Switch On Auto-Exist
 
+The stretching method consists of performing a stretching action, executing an `intend-go`, and immediately letting go of the stretch right after the `"Go"` cue.
+
 1. Establish a boundary constraint (e.g., grey circle, taskbar edge, game area bottom border, or smartphone bottom bezel) with a rule such as *"pointer should not be allowed to cross the line/circle."*—the subconscious enforces the stop while your conscious mind pushes further to create the stretch.
 
 2. From the stretched offset position, perform `intend-go` to *"go and continuously exist inside target number 1 when I say `Go`"*, and release from the stretched position right after saying `"Go"` which enables `auto-exist` by the time it reaches target `1`.
