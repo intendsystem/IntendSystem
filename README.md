@@ -72,7 +72,7 @@ While these principles may or may not have parallels in biological studies in so
 
  1. **Random Target Selection:** Using multiple squares and the intend to hit random squares in the gameplay rules of the blue-squares game makes the subconscious do the action (go and continuously exist at the randomly selected square), which keeps the conscious mind uninvolved because the target was selected by the subconscious, the movement starts first, and the conscious mind comes to know later—and it works because humans know the meaning of "random."
 
- 2. **Exist (Closed-Loop Control System):** A closed-loop control state—which we called `exist`—is activated when you intend to exist at a new target rather than generally moving in the direction of the target (open-loop control system). An `exist` intent solves **"The Gaze-Shift Problem."**
+ 2. **Exist (Closed-Loop Control System):** A closed-loop control state—which we called `exist`—is activated when you intend to exist at a new target rather than generally moving in the direction of the target (open-loop control system). An `exist` intent solves the gaze-shift problem.
 
  3. **If-Condition Triggers:** An if-condition based intend avoids conscious mind interference due to the inability of the conscious mind to quickly engage when the if-condition is met and the intended action starts.
 
