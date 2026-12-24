@@ -120,7 +120,7 @@ An **intend** defines a target state, task sequence, or conditional/loop rule (`
 
 ### Defining Auto-Exist
 
-`Auto-exist` is the `exist` intend running continuously without stopping. When at rest, it continuously tries to exist wherever the pointer or limb currently is; when placed on a moving target, it tracks and moves along with that target; and the moment you switch to a new target, it moves toward the new target and continuously exists on it.
+`Auto-exist` is the `exist` intend running continuously without stopping. When at rest, it continuously tries to exist wherever the pointer or limb currently is; when placed on a moving target, it tracks and moves along with that target; and the moment you intend to switch to a new target, it moves toward the new target and continuously exists on it.
 
 ### The Stretching Method To Switch On Auto-Exist
 
