@@ -162,7 +162,7 @@ All execution modes rely on **if-condition based triggers** (such as saying `"Go
 
 ## 6. Gaming, Task Automation & Session Continuity
 
-* **Rule Control via Intends Under Subconscious Takeover:** Gameplay rules must be governed and modified using intends rather than manual hand steering because once the subconscious takes over the game loop, you cannot steer or dictate those rules manually with your hand.
+* **Rule Control via Intends Under Subconscious Takeover:** Gameplay rules must be governed and modified using intends rather than manual hand steering because once the subconscious takes over the game loop, you cannot steer or dictate those rules manually with your hand. For example, you can intend/imagine click positions as an `intend-go` sequence—such as "make a single click on the enemy's head hitbox first, then shift to the body hitbox (you imagine the position) and keep clicking until the enemy player is down"—demonstrating that intends not only govern click positions, but also support conditional logic (if conditions), loops and even break conditions to exit loops. In fast reflex benchmarks like the red dot aim test in the app, a high-level intent such as "play the game using intend-go" is often enough to hand the entire loop over to subconscious execution.
 
 * **Blue-Squares Game & Flow State:** Enable `auto-exist` at the bottom border of the compact arena, trigger `intend-go` with a cluster gameplay rule, and withdraw conscious micromanagement. If conscious interference creeps in, relax the hand and execute a sudden cutoff of conscious cooperation—the loop continues without conscious intervention.
 
