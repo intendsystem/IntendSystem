@@ -1,8 +1,8 @@
 # The Intend System & Auto-Exist Framework
 
-The **Intend System** is a motor-control and intent-driven task execution framework built on a practical insight: most of the underlying closed-loop motor, visual-tracking, and automaticity capabilities already exist biologically—the main bottleneck is conscious trajectory micromanagement, abrupt stop-and-start arrest, and cognitive-motor friction. Across pointer navigation, subconscious click automation, aim training, desktop/DAW automation, and physical limb tasks, the framework provides a systematic method to enable and route those capabilities. Instead of issuing continuous conscious steering commands (`Δx, Δy` or joint-by-joint corrections) or manually timing every click, the user specifies target states, boundary constraints, or conditional/iterative rules as **intends**, allowing subconscious closed-loop control loops to execute both the movement and the click patterns.
+The **Intend System** is a motor-control and intent-driven task execution framework developed from independent empirical testing. Through a series of breakthroughs, it identified underlying closed-loop motor, visual-tracking, and automaticity capabilities—and established practical methods to switch them on and route them directly, removing the main bottleneck: conscious trajectory micromanagement. Instead of issuing continuous conscious steering commands (`Δx, Δy` or joint-by-joint corrections) or manually timing every click, the user specifies target states, or conditional/iterative rules as **intends**, allowing subconscious closed-loop control loops to execute both the movement and the click patterns.
 
-Note: The models, mechanisms, and estimates described in this document are practitioner hypotheses derived from interactive experiments, not validated neuroscience claims. Independent testing and formal measurement are left to researchers.
+Note: The models, mechanisms, and estimates described in this document are practitioner hypotheses derived from independent experiments, not validated neuroscience claims. Formal measurement and testing are left to researchers.
 
 ## 1. Control Architecture & Diagrams
 
