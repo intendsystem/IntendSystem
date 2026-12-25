@@ -80,7 +80,7 @@ While these principles may or may not have parallels in biological studies in so
 
  5. **Z-Axis Force Cancellation:** Z-axis constant reaction forces cancellation—when Z-axis forces are kept constant, the 3-dimensional hand system can work accurately on the 2-dimensional mouse pad.
 
- 6. **Auto-Exist:** Letting your hand or any limb physically feel like it's trying to continuously exist wherever the pointer/hand/limb currently is enables a mode in which the system stays in a ready-to-move state to any new intended point without conscious consent or involvement—which we called `auto-exist`. Once active, it also supports intend chaining for multi-step complex tasks.
+ 6. **Auto-Exist:** Letting your hand or any limb physically feel like it's trying to continuously exist wherever the pointer/hand/limb currently is enables a continuous closed-loop mode in which the effector stays in a ready-to-move state to any new intended point without conscious consent or involvement—which we called `auto-exist`. Once active, it also supports intend chaining for multi-step complex tasks.
 
  7. **The Stretching Method:** Using the stretching method to enable `auto-exist`.
 
