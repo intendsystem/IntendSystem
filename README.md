@@ -1,6 +1,6 @@
 # The Intend System & Auto-Exist Framework
 
-The **Intend System** is a motor-control and intent-driven task execution framework developed from independent empirical testing. Through a series of breakthroughs, it identified underlying closed-loop motor, visual-tracking, and automaticity capabilities—and established practical methods to switch them on and route them directly, removing the main bottleneck: conscious trajectory micromanagement. Instead of issuing continuous conscious steering commands (`Δx, Δy` or joint-by-joint corrections) or manually timing every click, the user specifies target states, or conditional/iterative rules as **intends**, allowing subconscious closed-loop system to execute both the movement and the click patterns.
+The **Intend System** is a motor-control and intent-driven task execution framework developed from independent empirical testing. Through a series of breakthroughs, it identified underlying closed-loop motor, visual-tracking, and automaticity capabilities—and established practical methods to switch them on and route them directly, removing the main bottleneck: conscious trajectory micromanagement. Instead of issuing continuous conscious steering commands (`Δx, Δy` or joint-by-joint corrections) or manually timing every click, the user specifies target states, or conditional/iterative rules as **intends**, allowing the subconscious closed-loop system to execute both the movement and the click patterns.
 
 Note: The models, mechanisms, and estimates described in this document are practitioner hypotheses derived from independent experiments, not validated neuroscience claims. Formal measurement and testing are left to researchers.
 
@@ -64,7 +64,7 @@ Conflicting intends happen when an active `auto-exist` motor loop fires a carryo
 
 ### Why Auto-Exist Isn't the Default Mode: The Safety Clutch
  
-Your default state isn't the weak version—it's the safety clutch. `auto-exist` is the performance gear: the brain leaves it off by default to prevent accidental actions and save energy, and the Intend System simply gives you the switch to engage it deliberately when you actually need speed and precision.
+Your default state isn't the weak version—it's the safety clutch. `Auto-exist` is the performance gear: the brain leaves it off by default to prevent accidental actions and save energy, and the Intend System simply gives you the switch to engage it deliberately when you actually need speed and precision.
 
 ## 2. Breakthroughs
 
@@ -128,7 +128,7 @@ The stretching method consists of performing a stretching action, executing an `
 
 1. Establish a boundary constraint (e.g., grey circle, taskbar edge, game area bottom border, or smartphone bottom bezel) with a rule such as *"pointer should not be allowed to cross the line/circle."*—the subconscious enforces the stop while your conscious mind pushes further to create the stretch.
 
-2. From the stretched offset position, perform `intend-go` to *"go and continuously exist inside target number 1 when I say `Go`"*, and release from the stretched position right after saying `"Go"` which enables `auto-exist` by the time it reaches target `1`.
+2. From the stretched offset position, perform `intend-go` to *"go and continuously exist inside target number 1 when I say `Go`"*, and release from the stretched position right after saying `"Go"`, which enables `auto-exist` by the time it reaches target `1`.
 
 3. To recognize the feel of the subconscious-initiated movement, execute the stretching action again and perform `intend-go` for targets `1` through `9` in one continuous sequence.
 
